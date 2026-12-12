@@ -1,7 +1,10 @@
 package ui;
 
 import data.GestorServicios;
-import model.ServicioTuristico;
+import data.GestorVehiculos;
+import model.Registrable;
+
+import java.util.List;
 
 /**
  * Punto de entrada de Llanquihue Tour v4
@@ -9,12 +12,32 @@ import model.ServicioTuristico;
 public class Main {
 
     void main() {
-        ServicioTuristico[] st = GestorServicios.generarServiciosTuristicos();
+        List<Registrable> st = GestorServicios.generar();
+        List<Registrable> vh = GestorVehiculos.generar();
+        // List<Registrable> ps = GestorPersonas.generar();
 
+        System.out.println("========================================");
         System.out.println("Servicios Turisticos:");
-        for(ServicioTuristico s: st){
+        System.out.println("========================================");
+        for(Registrable s: st){
             s.mostrarResumen();
-            System.out.println("========================================");
+            System.out.println("----------------------------------------");
         }
+
+        System.out.println("========================================");
+        System.out.println("Vehiculos:");
+        System.out.println("========================================");
+        for(Registrable v: vh){
+            v.mostrarResumen();
+            System.out.println("----------------------------------------");
+        }
+
+        //System.out.println("========================================");
+        //System.out.println("Personas:");
+        //System.out.println("========================================");
+        //for(Registrable p: ps){
+        //    p.mostrarResumen();
+        //    System.out.println("----------------------------------------");
+        //}
     }
 }
