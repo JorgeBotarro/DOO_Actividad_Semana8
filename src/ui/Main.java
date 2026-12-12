@@ -1,5 +1,6 @@
 package ui;
 
+import data.GestorPersonas;
 import data.GestorServicios;
 import data.GestorVehiculos;
 import model.Registrable;
@@ -14,7 +15,7 @@ public class Main {
     void main() {
         List<Registrable> st = GestorServicios.generar();
         List<Registrable> vh = GestorVehiculos.generar();
-        // List<Registrable> ps = GestorPersonas.generar();
+        List<Registrable> ps = GestorPersonas.generar();
 
         System.out.println("========================================");
         System.out.println("Servicios Turisticos:");
@@ -32,12 +33,12 @@ public class Main {
             System.out.println("----------------------------------------");
         }
 
-        //System.out.println("========================================");
-        //System.out.println("Personas:");
-        //System.out.println("========================================");
-        //for(Registrable p: ps){
-        //    p.mostrarResumen();
-        //    System.out.println("----------------------------------------");
-        //}
+        System.out.println("========================================");
+        System.out.println("Personas:");
+        System.out.println("========================================");
+        for(Registrable p: ps){
+            p.mostrarResumen();
+            System.out.println("----------------------------------------");
+        }
     }
 }

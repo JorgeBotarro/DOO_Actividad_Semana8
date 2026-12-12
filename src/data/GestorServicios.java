@@ -12,7 +12,7 @@ public class GestorServicios implements GestorEntidades {
 
     /**
      * Genera dos de cada tipo de Servicio Turistico, con datos de prueba
-     * @return Una lista de 8 servicios turisticos, con cada permutacion de clase.
+     * @return Una lista de 6 servicios turisticos, con cada permutacion de clase.
      */
     public static List<Registrable> generar() {
         List<Registrable> st = new ArrayList<>();
