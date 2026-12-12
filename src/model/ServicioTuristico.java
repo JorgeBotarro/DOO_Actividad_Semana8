@@ -3,7 +3,7 @@ package model;
 /**
  * Clase Base de Servicio Turistico
  */
-public class ServicioTuristico {
+public class ServicioTuristico implements Registrable {
     private String nombre;
     private Double duracionHoras;
 
@@ -30,14 +30,6 @@ public class ServicioTuristico {
     public ServicioTuristico(String nombre, Double duracionHoras) {
         this.nombre = nombre;
         this.duracionHoras = duracionHoras;
-    }
-
-    /**
-     * Muestra la informacion del Servicio Turistico, un dato por linea.
-     */
-    public void mostrarInformacion() {
-        System.out.println("Nombre: " + getNombre());
-        System.out.println("Duracion Horas: " + getDuracionHoras());
     }
 
     /**
@@ -70,6 +62,12 @@ public class ServicioTuristico {
      */
     public void setDuracionHoras(Double duracionHoras) {
         this.duracionHoras = duracionHoras;
+    }
+
+    @Override
+    public void mostrarResumen() {
+        System.out.println("Nombre: " + getNombre());
+        System.out.println("Duracion Horas: " + getDuracionHoras());
     }
 
     @Override

@@ -48,13 +48,6 @@ public class RutaGastronomica extends ServicioTuristico {
         this.numeroParadas = numeroParadas;
     }
 
-    @Override
-    public void mostrarInformacion() {
-        super.mostrarInformacion();
-
-        System.out.println("Numero de Paradas: " + getNumeroParadas());
-    }
-
     /**
      * Getter de Numero de Paradas
      * @return Numero de Paradas
@@ -69,6 +62,12 @@ public class RutaGastronomica extends ServicioTuristico {
      */
     public void setNumeroParadas(int numeroParadas) {
         this.numeroParadas = numeroParadas;
+    }
+
+    @Override
+    public void mostrarResumen() {
+        super.mostrarResumen();
+        System.out.println("Numero de Paradas: " + getNumeroParadas());
     }
 
     @Override

@@ -13,7 +13,7 @@ public class Main {
 
         System.out.println("Servicios Turisticos:");
         for(ServicioTuristico s: st){
-            s.mostrarInformacion();
+            s.mostrarResumen();
             System.out.println("========================================");
         }
     }

@@ -51,13 +51,6 @@ public class PaseoLacustre extends ServicioTuristico {
         this.tipoEmbarcacion = tipoEmbarcacion;
     }
 
-    @Override
-    public void mostrarInformacion() {
-        super.mostrarInformacion();
-
-        System.out.println("Tipo de Embarcacion: " + getTipoEmbarcacion());
-    }
-
     /**
      * Getter de Tipo de Embarcacion
      * @return Tipo de Embarcacion
@@ -72,6 +65,12 @@ public class PaseoLacustre extends ServicioTuristico {
      */
     public void setTipoEmbarcacion(String tipoEmbarcacion) {
         this.tipoEmbarcacion = tipoEmbarcacion;
+    }
+
+    @Override
+    public void mostrarResumen() {
+        super.mostrarResumen();
+        System.out.println("Tipo de Embarcacion: " + getTipoEmbarcacion());
     }
 
     @Override
