@@ -15,7 +15,7 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Constructor Parcial
-     * @param lugarHistorico
+     * @param lugarHistorico Lugar Historico
      */
     public ExcursionCultural(String lugarHistorico) {
         super();
@@ -24,7 +24,7 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Constructor de Copia Vacio
-     * @param servicioTuristico
+     * @param servicioTuristico Servicio a Copiar
      */
     public ExcursionCultural(ServicioTuristico servicioTuristico) {
         super(servicioTuristico);
@@ -32,8 +32,8 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Constructor de Copia Completo
-     * @param servicioTuristico
-     * @param lugarHistorico
+     * @param servicioTuristico Servicio a Copiar
+     * @param lugarHistorico Lugar Historico
      */
     public ExcursionCultural(ServicioTuristico servicioTuristico, String lugarHistorico) {
         super(servicioTuristico);
@@ -42,9 +42,9 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Constructor Completo
-     * @param nombre
-     * @param duracionHoras
-     * @param lugarHistorico
+     * @param nombre Nombre
+     * @param duracionHoras Duracion en Horas
+     * @param lugarHistorico Lugar Historico
      */
     public ExcursionCultural(String nombre, Double duracionHoras, String lugarHistorico) {
         super(nombre, duracionHoras);
@@ -60,7 +60,7 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Getter de Lugar Historico
-     * @return
+     * @return Lugar Historico
      */
     public String getLugarHistorico() {
         return lugarHistorico;
@@ -68,7 +68,7 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Setter de Lugar Historico
-     * @param lugarHistorico
+     * @param lugarHistorico Lugar Historico
      */
     public void setLugarHistorico(String lugarHistorico) {
         this.lugarHistorico = lugarHistorico;

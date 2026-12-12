@@ -15,7 +15,7 @@ public class ServicioTuristico {
 
     /**
      * Constructor de Copia
-     * @param servicioTuristico
+     * @param servicioTuristico Servicio a Copiar
      */
     public ServicioTuristico(ServicioTuristico servicioTuristico) {
         this.nombre = servicioTuristico.nombre;
@@ -24,8 +24,8 @@ public class ServicioTuristico {
 
     /**
      * Constructor Completo
-     * @param nombre
-     * @param duracionHoras
+     * @param nombre Nombre
+     * @param duracionHoras Duracion en Horas
      */
     public ServicioTuristico(String nombre, Double duracionHoras) {
         this.nombre = nombre;
@@ -42,7 +42,7 @@ public class ServicioTuristico {
 
     /**
      * Getter de Nombre
-     * @return
+     * @return Nombre
      */
     public String getNombre() {
         return nombre;
@@ -50,7 +50,7 @@ public class ServicioTuristico {
 
     /**
      * Setter de Nombre
-     * @param nombre
+     * @param nombre Nombre
      */
     public void setNombre(String nombre) {
         this.nombre = nombre;
@@ -58,7 +58,7 @@ public class ServicioTuristico {
 
     /**
      * Getter de Duracion en Horas
-     * @return
+     * @return Duracion en Horas
      */
     public Double getDuracionHoras() {
         return duracionHoras;
@@ -66,7 +66,7 @@ public class ServicioTuristico {
 
     /**
      * Setter de Duracion en Horas
-     * @param duracionHoras
+     * @param duracionHoras Duracion en Horas
      */
     public void setDuracionHoras(Double duracionHoras) {
         this.duracionHoras = duracionHoras;

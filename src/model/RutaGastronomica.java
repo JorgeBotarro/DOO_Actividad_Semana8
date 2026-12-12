@@ -12,7 +12,7 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Constructor Parcial
-     * @param numeroParadas
+     * @param numeroParadas Numero de Paradas
      */
     public RutaGastronomica(int numeroParadas) {
         super();
@@ -21,7 +21,7 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Constructor de Copia Vacio
-     * @param servicioTuristico
+     * @param servicioTuristico Servicio a Copiar
      */
     public RutaGastronomica(ServicioTuristico servicioTuristico) {
         super(servicioTuristico);
@@ -29,8 +29,8 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Constructor de Copia Completo
-     * @param servicioTuristico
-     * @param numeroParadas
+     * @param servicioTuristico Servicio a Copiar
+     * @param numeroParadas Numero de Paradas
      */
     public RutaGastronomica(ServicioTuristico servicioTuristico, int numeroParadas) {
         super(servicioTuristico);
@@ -39,9 +39,9 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Constructor Completo
-     * @param nombre
-     * @param duracionHoras
-     * @param numeroParadas
+     * @param nombre Nombre
+     * @param duracionHoras Duracion en Horas
+     * @param numeroParadas Numero de Paradas
      */
     public RutaGastronomica(String nombre, Double duracionHoras, int numeroParadas) {
         super(nombre, duracionHoras);
@@ -57,7 +57,7 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Getter de Numero de Paradas
-     * @return
+     * @return Numero de Paradas
      */
     public int getNumeroParadas() {
         return numeroParadas;
@@ -65,7 +65,7 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Setter de Numero de Paradas
-     * @param numeroParadas
+     * @param numeroParadas Numero de Paradas
      */
     public void setNumeroParadas(int numeroParadas) {
         this.numeroParadas = numeroParadas;

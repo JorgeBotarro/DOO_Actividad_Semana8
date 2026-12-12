@@ -15,7 +15,7 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Constructor Parcial
-     * @param tipoEmbarcacion
+     * @param tipoEmbarcacion Tipo de Embarcacion
      */
     public PaseoLacustre(String tipoEmbarcacion) {
         super();
@@ -24,7 +24,7 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Constructor de Copia Vacio
-     * @param servicioTuristico
+     * @param servicioTuristico Servicio a Copiar
      */
     public PaseoLacustre(ServicioTuristico servicioTuristico) {
         super(servicioTuristico);
@@ -32,8 +32,8 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Constructor de Copia Completo
-     * @param servicioTuristico
-     * @param tipoEmbarcacion
+     * @param servicioTuristico Servicio a Copiar
+     * @param tipoEmbarcacion Tipo de Embarcacion
      */
     public PaseoLacustre(ServicioTuristico servicioTuristico, String tipoEmbarcacion) {
         super(servicioTuristico);
@@ -42,9 +42,9 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Constructor Completo
-     * @param nombre
-     * @param duracionHoras
-     * @param tipoEmbarcacion
+     * @param nombre Nombre
+     * @param duracionHoras Duracion en Horas
+     * @param tipoEmbarcacion Tipo de Embarcacion
      */
     public PaseoLacustre(String nombre, Double duracionHoras, String tipoEmbarcacion) {
         super(nombre, duracionHoras);
@@ -60,7 +60,7 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Getter de Tipo de Embarcacion
-     * @return
+     * @return Tipo de Embarcacion
      */
     public String getTipoEmbarcacion() {
         return tipoEmbarcacion;
@@ -68,7 +68,7 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Setter de Tipo de Embarcacion
-     * @param tipoEmbarcacion
+     * @param tipoEmbarcacion Tipo de Embarcacion
      */
     public void setTipoEmbarcacion(String tipoEmbarcacion) {
         this.tipoEmbarcacion = tipoEmbarcacion;
