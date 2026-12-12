@@ -3,7 +3,7 @@ package model;
 /**
  * Clase Base de Servicio Turistico
  */
-public class ServicioTuristico implements Registrable {
+public abstract class ServicioTuristico implements Registrable {
     private String nombre;
     private Double duracionHoras;
 

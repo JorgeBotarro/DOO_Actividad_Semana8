@@ -17,8 +17,6 @@ public class GestorVehiculos implements GestorEntidades {
     public static List<Registrable> generar() {
         List<Registrable> vh = new ArrayList<>();
 
-        vh.add(new Vehiculo("Prueba Base 1", 123.0d, 234.0d));
-        vh.add(new Vehiculo("Prueba Base 2", 321.0d, 432.0d));
         vh.add(new Bus("Prueba Bus 1", 135.0d, 531.0d, "Bus", 24, 2));
         vh.add(new Bus("Prueba Bus 2", 147.0d, 741.0d, "Bus", 28, 2));
         vh.add(new Bus("Prueba Bus 3", 159.0d, 951.0d, "MicroBus", 16, 1));

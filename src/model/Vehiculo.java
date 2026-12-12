@@ -3,7 +3,7 @@ package model;
 /**
  * Clase Base de Vehículo
  */
-public class Vehiculo implements Registrable {
+public abstract class Vehiculo implements Registrable {
     private String nombre;
     private Double precioLtCombustible;
     private Double precioHrViaje;

@@ -17,8 +17,6 @@ public class GestorServicios implements GestorEntidades {
     public static List<Registrable> generar() {
         List<Registrable> st = new ArrayList<>();
 
-        st.add(new ServicioTuristico("Prueba Base 1", 1.2d));
-        st.add(new ServicioTuristico("Prueba Base 2", 1.7d));
         st.add(new ExcursionCultural("Prueba Ex 1", 2.1d, "Hanga Roa"));
         st.add(new ExcursionCultural("Prueba Ex 2", 1.0d, "Los Andes"));
         st.add(new PaseoLacustre("Prueba Pl 1", 0.7d, "Bote"));
