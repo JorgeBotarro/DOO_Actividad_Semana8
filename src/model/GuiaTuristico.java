@@ -12,6 +12,7 @@ public class GuiaTuristico extends Persona {
 
     /**
      * Constructor Parcial
+     *
      * @param ciudad Ciudad
      */
     public GuiaTuristico(String tipo, String ciudad) {
@@ -21,6 +22,7 @@ public class GuiaTuristico extends Persona {
 
     /**
      * Constructor de Copia Vacio
+     *
      * @param persona Persona a Copiar
      */
     public GuiaTuristico(Persona persona) {
@@ -29,8 +31,9 @@ public class GuiaTuristico extends Persona {
 
     /**
      * Constructor de Copia Completo
+     *
      * @param persona Persona a Copiar
-     * @param ciudad Ciudad
+     * @param ciudad  Ciudad
      */
     public GuiaTuristico(Persona persona, String ciudad) {
         super(persona);
@@ -39,6 +42,7 @@ public class GuiaTuristico extends Persona {
 
     /**
      * Constructor Completo
+     *
      * @param nombre Nombre
      * @param sueldo Sueldo
      * @param ciudad Ciudad
@@ -50,6 +54,7 @@ public class GuiaTuristico extends Persona {
 
     /**
      * Getter de Ciudad
+     *
      * @return Ciudad
      */
     public String getCiudad() {
@@ -58,6 +63,7 @@ public class GuiaTuristico extends Persona {
 
     /**
      * Setter de Ciudad
+     *
      * @param ciudad Ciudad
      */
     public void setCiudad(String ciudad) {
@@ -65,9 +71,11 @@ public class GuiaTuristico extends Persona {
     }
 
     @Override
-    public void mostrarResumen() {
-        super.mostrarResumen();
-        System.out.println("Ciudad: " + getCiudad());
+    public String mostrarResumen() {
+        String resumen = "";
+        resumen += super.mostrarResumen();
+        resumen += "Ciudad: " + getCiudad() + "\n";
+        return resumen;
     }
 
     @Override

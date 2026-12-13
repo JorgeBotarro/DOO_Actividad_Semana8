@@ -12,6 +12,7 @@ public class Secretario extends Persona {
 
     /**
      * Constructor Parcial
+     *
      * @param superior Superior
      */
     public Secretario(String superior) {
@@ -21,6 +22,7 @@ public class Secretario extends Persona {
 
     /**
      * Constructor de Copia Vacio
+     *
      * @param persona Persona a Copiar
      */
     public Secretario(Persona persona) {
@@ -29,7 +31,8 @@ public class Secretario extends Persona {
 
     /**
      * Constructor de Copia Completo
-     * @param persona Persona a Copiar
+     *
+     * @param persona  Persona a Copiar
      * @param superior Superior
      */
     public Secretario(Persona persona, String superior) {
@@ -39,8 +42,9 @@ public class Secretario extends Persona {
 
     /**
      * Constructor Completo
-     * @param nombre Nombre
-     * @param sueldo Sueldo
+     *
+     * @param nombre   Nombre
+     * @param sueldo   Sueldo
      * @param superior Superior
      */
     public Secretario(String nombre, Double sueldo, String superior) {
@@ -50,6 +54,7 @@ public class Secretario extends Persona {
 
     /**
      * Getter de Superior
+     *
      * @return Superior
      */
     public String getSuperior() {
@@ -58,6 +63,7 @@ public class Secretario extends Persona {
 
     /**
      * Setter de Superior
+     *
      * @param superior Superior
      */
     public void setSuperior(String superior) {
@@ -65,9 +71,11 @@ public class Secretario extends Persona {
     }
 
     @Override
-    public void mostrarResumen() {
-        super.mostrarResumen();
-        System.out.println("Superior: " + getSuperior());
+    public String mostrarResumen() {
+        String resumen = "";
+        resumen += super.mostrarResumen();
+        resumen += "Superior: " + getSuperior() + "\n";
+        return resumen;
     }
 
     @Override

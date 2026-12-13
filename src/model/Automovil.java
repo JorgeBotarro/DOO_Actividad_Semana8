@@ -15,6 +15,7 @@ public class Automovil extends Vehiculo {
 
     /**
      * Constructor Parcial
+     *
      * @param tipo Tipo de Automovil
      */
     public Automovil(String tipo) {
@@ -24,6 +25,7 @@ public class Automovil extends Vehiculo {
 
     /**
      * Constructor de Copia Vacio
+     *
      * @param vehiculo Vehículo a Copiar
      */
     public Automovil(Vehiculo vehiculo) {
@@ -32,8 +34,9 @@ public class Automovil extends Vehiculo {
 
     /**
      * Constructor de Copia Completo
+     *
      * @param vehiculo Vehículo a Copiar
-     * @param tipo Tipo de vehículo
+     * @param tipo     Tipo de vehículo
      */
     public Automovil(Vehiculo vehiculo, String tipo) {
         super(vehiculo);
@@ -42,10 +45,11 @@ public class Automovil extends Vehiculo {
 
     /**
      * Constructor Completo
-     * @param nombre Nombre
+     *
+     * @param nombre              Nombre
      * @param precioLtCombustible Duracion en Horas
-     * @param precioHrViaje Lugar Historico
-     * @param tipo Tipo de vehículo
+     * @param precioHrViaje       Lugar Historico
+     * @param tipo                Tipo de vehículo
      */
     public Automovil(String nombre, Double precioLtCombustible, Double precioHrViaje, String tipo) {
         super(nombre, precioLtCombustible, precioHrViaje);
@@ -54,6 +58,7 @@ public class Automovil extends Vehiculo {
 
     /**
      * Getter de Tipo de Vehículo
+     *
      * @return Tipo de Vehículo
      */
     public String getTipo() {
@@ -62,6 +67,7 @@ public class Automovil extends Vehiculo {
 
     /**
      * Setter de Tipo de Vehículo
+     *
      * @param tipo Tipo de Vehículo
      */
     public void setTipo(String tipo) {
@@ -69,9 +75,11 @@ public class Automovil extends Vehiculo {
     }
 
     @Override
-    public void mostrarResumen() {
-        super.mostrarResumen();
-        System.out.println("Tipo de Vehiculo: " + tipo);
+    public String mostrarResumen() {
+        String resumen = "";
+        resumen += super.mostrarResumen();
+        resumen += "Tipo de Vehiculo: " + tipo + "\n";
+        return resumen;
     }
 
     @Override

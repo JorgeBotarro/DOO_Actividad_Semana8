@@ -1,6 +1,9 @@
 package data;
 
-import model.*;
+import model.ExcursionCultural;
+import model.PaseoLacustre;
+import model.Registrable;
+import model.RutaGastronomica;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -12,6 +15,7 @@ public class GestorServicios implements GestorEntidades {
 
     /**
      * Genera dos de cada tipo de Servicio Turistico, con datos de prueba
+     *
      * @return Una lista de 6 servicios turisticos, con cada permutacion de clase.
      */
     public static List<Registrable> generar() {

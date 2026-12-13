@@ -15,6 +15,7 @@ public abstract class Persona implements Registrable {
 
     /**
      * Constructor de Copia
+     *
      * @param persona Persona a Copiar
      */
     public Persona(Persona persona) {
@@ -24,6 +25,7 @@ public abstract class Persona implements Registrable {
 
     /**
      * Constructor Completo
+     *
      * @param nombre Nombre
      * @param sueldo Sueldo
      */
@@ -34,6 +36,7 @@ public abstract class Persona implements Registrable {
 
     /**
      * Getter de Nombre
+     *
      * @return Nombre
      */
     public String getNombre() {
@@ -42,6 +45,7 @@ public abstract class Persona implements Registrable {
 
     /**
      * Setter de Nombre
+     *
      * @param nombre Nombre
      */
     public void setNombre(String nombre) {
@@ -50,6 +54,7 @@ public abstract class Persona implements Registrable {
 
     /**
      * Getter de Sueldo
+     *
      * @return Sueldo
      */
     public Double getSueldo() {
@@ -58,6 +63,7 @@ public abstract class Persona implements Registrable {
 
     /**
      * Setter de Sueldo
+     *
      * @param sueldo Sueldo
      */
     public void setSueldo(Double sueldo) {
@@ -65,9 +71,11 @@ public abstract class Persona implements Registrable {
     }
 
     @Override
-    public void mostrarResumen() {
-        System.out.println("Nombre: " + getNombre());
-        System.out.println("Sueldo: " + getSueldo());
+    public String mostrarResumen() {
+        String resumen = "";
+        resumen += "Nombre: " + getNombre() + "\n";
+        resumen += "Sueldo: " + getSueldo() + "\n";
+        return resumen;
     }
 
     @Override

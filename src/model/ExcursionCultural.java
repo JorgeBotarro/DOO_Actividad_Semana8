@@ -15,6 +15,7 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Constructor Parcial
+     *
      * @param lugarHistorico Lugar Historico
      */
     public ExcursionCultural(String lugarHistorico) {
@@ -24,6 +25,7 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Constructor de Copia Vacio
+     *
      * @param servicioTuristico Servicio a Copiar
      */
     public ExcursionCultural(ServicioTuristico servicioTuristico) {
@@ -32,8 +34,9 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Constructor de Copia Completo
+     *
      * @param servicioTuristico Servicio a Copiar
-     * @param lugarHistorico Lugar Historico
+     * @param lugarHistorico    Lugar Historico
      */
     public ExcursionCultural(ServicioTuristico servicioTuristico, String lugarHistorico) {
         super(servicioTuristico);
@@ -42,8 +45,9 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Constructor Completo
-     * @param nombre Nombre
-     * @param duracionHoras Duracion en Horas
+     *
+     * @param nombre         Nombre
+     * @param duracionHoras  Duracion en Horas
      * @param lugarHistorico Lugar Historico
      */
     public ExcursionCultural(String nombre, Double duracionHoras, String lugarHistorico) {
@@ -53,6 +57,7 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Getter de Lugar Historico
+     *
      * @return Lugar Historico
      */
     public String getLugarHistorico() {
@@ -61,6 +66,7 @@ public class ExcursionCultural extends ServicioTuristico {
 
     /**
      * Setter de Lugar Historico
+     *
      * @param lugarHistorico Lugar Historico
      */
     public void setLugarHistorico(String lugarHistorico) {
@@ -68,9 +74,11 @@ public class ExcursionCultural extends ServicioTuristico {
     }
 
     @Override
-    public void mostrarResumen() {
-        super.mostrarResumen();
-        System.out.println("Lugar historico: " + getLugarHistorico());
+    public String mostrarResumen() {
+        String resumen = "";
+        resumen += super.mostrarResumen();
+        resumen += "Lugar historico: " + getLugarHistorico() + "\n";
+        return resumen;
     }
 
     @Override

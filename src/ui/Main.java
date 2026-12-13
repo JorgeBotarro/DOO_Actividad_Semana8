@@ -5,6 +5,7 @@ import data.GestorServicios;
 import data.GestorVehiculos;
 import model.Registrable;
 
+import java.util.ArrayList;
 import java.util.List;
 
 /**
@@ -13,32 +14,12 @@ import java.util.List;
 public class Main {
 
     void main() {
-        List<Registrable> st = GestorServicios.generar();
-        List<Registrable> vh = GestorVehiculos.generar();
-        List<Registrable> ps = GestorPersonas.generar();
+        List<Registrable> rs = new ArrayList<>();
 
-        System.out.println("========================================");
-        System.out.println("Servicios Turisticos:");
-        System.out.println("========================================");
-        for(Registrable s: st){
-            s.mostrarResumen();
-            System.out.println("----------------------------------------");
-        }
+        rs.addAll(GestorServicios.generar());
+        rs.addAll(GestorVehiculos.generar());
+        rs.addAll(GestorPersonas.generar());
 
-        System.out.println("========================================");
-        System.out.println("Vehiculos:");
-        System.out.println("========================================");
-        for(Registrable v: vh){
-            v.mostrarResumen();
-            System.out.println("----------------------------------------");
-        }
-
-        System.out.println("========================================");
-        System.out.println("Personas:");
-        System.out.println("========================================");
-        for(Registrable p: ps){
-            p.mostrarResumen();
-            System.out.println("----------------------------------------");
-        }
+        Editor editor = new Editor(rs);
     }
 }

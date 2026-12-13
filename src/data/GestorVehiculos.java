@@ -1,6 +1,8 @@
 package data;
 
-import model.*;
+import model.Automovil;
+import model.Bus;
+import model.Registrable;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -12,6 +14,7 @@ public class GestorVehiculos implements GestorEntidades {
 
     /**
      * Genera tres de cada tipo de Vehiculo, con datos de prueba
+     *
      * @return Una lista de 8 vehiculos, con cada permutacion de clase.
      */
     public static List<Registrable> generar() {

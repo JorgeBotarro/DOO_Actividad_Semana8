@@ -15,6 +15,7 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Constructor Parcial
+     *
      * @param tipoEmbarcacion Tipo de Embarcacion
      */
     public PaseoLacustre(String tipoEmbarcacion) {
@@ -24,6 +25,7 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Constructor de Copia Vacio
+     *
      * @param servicioTuristico Servicio a Copiar
      */
     public PaseoLacustre(ServicioTuristico servicioTuristico) {
@@ -32,18 +34,20 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Constructor de Copia Completo
+     *
      * @param servicioTuristico Servicio a Copiar
-     * @param tipoEmbarcacion Tipo de Embarcacion
+     * @param tipoEmbarcacion   Tipo de Embarcacion
      */
     public PaseoLacustre(ServicioTuristico servicioTuristico, String tipoEmbarcacion) {
         super(servicioTuristico);
         this.tipoEmbarcacion = tipoEmbarcacion;
     }
-
+  
     /**
      * Constructor Completo
-     * @param nombre Nombre
-     * @param duracionHoras Duracion en Horas
+     *
+     * @param nombre          Nombre
+     * @param duracionHoras   Duracion en Horas
      * @param tipoEmbarcacion Tipo de Embarcacion
      */
     public PaseoLacustre(String nombre, Double duracionHoras, String tipoEmbarcacion) {
@@ -53,6 +57,7 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Getter de Tipo de Embarcacion
+     *
      * @return Tipo de Embarcacion
      */
     public String getTipoEmbarcacion() {
@@ -61,6 +66,7 @@ public class PaseoLacustre extends ServicioTuristico {
 
     /**
      * Setter de Tipo de Embarcacion
+     *
      * @param tipoEmbarcacion Tipo de Embarcacion
      */
     public void setTipoEmbarcacion(String tipoEmbarcacion) {
@@ -68,9 +74,11 @@ public class PaseoLacustre extends ServicioTuristico {
     }
 
     @Override
-    public void mostrarResumen() {
-        super.mostrarResumen();
-        System.out.println("Tipo de Embarcacion: " + getTipoEmbarcacion());
+    public String mostrarResumen() {
+        String resumen = "";
+        resumen += super.mostrarResumen();
+        resumen += "Tipo de Embarcacion: " + getTipoEmbarcacion() + "\n";
+        return resumen;
     }
 
     @Override

@@ -13,8 +13,9 @@ public class CallCenter extends Persona {
 
     /**
      * Constructor Parcial
+     *
      * @param horaEntrada Hora de Entrada
-     * @param horaSalida Hora de Salida
+     * @param horaSalida  Hora de Salida
      */
     public CallCenter(String tipo, Double horaEntrada, Double horaSalida) {
         super();
@@ -24,6 +25,7 @@ public class CallCenter extends Persona {
 
     /**
      * Constructor de Copia Vacio
+     *
      * @param persona Persona a Copiar
      */
     public CallCenter(Persona persona) {
@@ -32,9 +34,10 @@ public class CallCenter extends Persona {
 
     /**
      * Constructor de Copia Completo
-     * @param persona Persona a Copiar
+     *
+     * @param persona     Persona a Copiar
      * @param horaEntrada Hora de Entrada
-     * @param horaSalida Hora de Salida
+     * @param horaSalida  Hora de Salida
      */
     public CallCenter(Persona persona, Double horaEntrada, Double horaSalida) {
         super(persona);
@@ -44,10 +47,11 @@ public class CallCenter extends Persona {
 
     /**
      * Constructor Completo
-     * @param nombre Nombre
-     * @param sueldo Sueldo
+     *
+     * @param nombre      Nombre
+     * @param sueldo      Sueldo
      * @param horaEntrada Hora de Entrada
-     * @param horaSalida Hora de Salida
+     * @param horaSalida  Hora de Salida
      */
     public CallCenter(String nombre, Double sueldo, Double horaEntrada, Double horaSalida) {
         super(nombre, sueldo);
@@ -57,6 +61,7 @@ public class CallCenter extends Persona {
 
     /**
      * Getter de Hora de Entrada
+     *
      * @return Hora de Entrada
      */
     public Double getHoraEntrada() {
@@ -65,6 +70,7 @@ public class CallCenter extends Persona {
 
     /**
      * Setter de Hora de Entrada
+     *
      * @param horaEntrada Hora de Entrada
      */
     public void setHoraEntrada(Double horaEntrada) {
@@ -73,6 +79,7 @@ public class CallCenter extends Persona {
 
     /**
      * Getter de Hora de Salida
+     *
      * @return Hora de Salida
      */
     public Double getHoraSalida() {
@@ -81,6 +88,7 @@ public class CallCenter extends Persona {
 
     /**
      * Setter de Hora de Salida
+     *
      * @param horaSalida Hora de Salida
      */
     public void setHoraSalida(Double horaSalida) {
@@ -88,10 +96,12 @@ public class CallCenter extends Persona {
     }
 
     @Override
-    public void mostrarResumen() {
-        super.mostrarResumen();
-        System.out.println("Hora de Entrada: " + getHoraEntrada());
-        System.out.println("Hora de Salida: " + getHoraSalida());
+    public String mostrarResumen() {
+        String resumen = "";
+        resumen += super.mostrarResumen();
+        resumen += "Hora de Entrada: " + getHoraEntrada() + "\n";
+        resumen += "Hora de Salida: " + getHoraSalida() + "\n";
+        return resumen;
     }
 
     @Override

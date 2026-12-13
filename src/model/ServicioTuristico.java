@@ -15,6 +15,7 @@ public abstract class ServicioTuristico implements Registrable {
 
     /**
      * Constructor de Copia
+     *
      * @param servicioTuristico Servicio a Copiar
      */
     public ServicioTuristico(ServicioTuristico servicioTuristico) {
@@ -24,7 +25,8 @@ public abstract class ServicioTuristico implements Registrable {
 
     /**
      * Constructor Completo
-     * @param nombre Nombre
+     *
+     * @param nombre        Nombre
      * @param duracionHoras Duracion en Horas
      */
     public ServicioTuristico(String nombre, Double duracionHoras) {
@@ -34,6 +36,7 @@ public abstract class ServicioTuristico implements Registrable {
 
     /**
      * Getter de Nombre
+     *
      * @return Nombre
      */
     public String getNombre() {
@@ -42,6 +45,7 @@ public abstract class ServicioTuristico implements Registrable {
 
     /**
      * Setter de Nombre
+     *
      * @param nombre Nombre
      */
     public void setNombre(String nombre) {
@@ -50,6 +54,7 @@ public abstract class ServicioTuristico implements Registrable {
 
     /**
      * Getter de Duracion en Horas
+     *
      * @return Duracion en Horas
      */
     public Double getDuracionHoras() {
@@ -58,6 +63,7 @@ public abstract class ServicioTuristico implements Registrable {
 
     /**
      * Setter de Duracion en Horas
+     *
      * @param duracionHoras Duracion en Horas
      */
     public void setDuracionHoras(Double duracionHoras) {
@@ -65,9 +71,11 @@ public abstract class ServicioTuristico implements Registrable {
     }
 
     @Override
-    public void mostrarResumen() {
-        System.out.println("Nombre: " + getNombre());
-        System.out.println("Duracion Horas: " + getDuracionHoras());
+    public String mostrarResumen() {
+        String resumen = "";
+        resumen += "Nombre: " + getNombre() + "\n";
+        resumen += "Duracion Horas: " + getDuracionHoras() + "\n";
+        return resumen;
     }
 
     @Override

@@ -6,5 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public interface GestorEntidades {
-    public static List<Registrable> generar() { return new ArrayList<>(); }
+    public static List<Registrable> generar() {
+        return new ArrayList<>();
+    }
 }

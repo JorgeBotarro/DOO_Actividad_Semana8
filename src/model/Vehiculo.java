@@ -16,6 +16,7 @@ public abstract class Vehiculo implements Registrable {
 
     /**
      * Constructor de Copia
+     *
      * @param vehiculo Vehiculo a Copiar
      */
     public Vehiculo(Vehiculo vehiculo) {
@@ -26,9 +27,10 @@ public abstract class Vehiculo implements Registrable {
 
     /**
      * Constructor Completo
-     * @param nombre Nombre
+     *
+     * @param nombre              Nombre
      * @param precioLtCombustible Precio Litro de Combustible
-     * @param precioHrViaje Precio por Hora de Viaje
+     * @param precioHrViaje       Precio por Hora de Viaje
      */
     public Vehiculo(String nombre, Double precioLtCombustible, Double precioHrViaje) {
         this.nombre = nombre;
@@ -38,6 +40,7 @@ public abstract class Vehiculo implements Registrable {
 
     /**
      * Getter de Nombre
+     *
      * @return Nombre
      */
     public String getNombre() {
@@ -46,6 +49,7 @@ public abstract class Vehiculo implements Registrable {
 
     /**
      * Setter de Nombre
+     *
      * @param nombre Nombre
      */
     public void setNombre(String nombre) {
@@ -54,6 +58,7 @@ public abstract class Vehiculo implements Registrable {
 
     /**
      * Getter de Precio Litro de Combustible
+     *
      * @return Precio Litro de Combustible
      */
     public Double getPrecioLtCombustible() {
@@ -62,6 +67,7 @@ public abstract class Vehiculo implements Registrable {
 
     /**
      * Setter de Precio Litro de Combustible
+     *
      * @param precioLtCombustible Precio Litro de Combustible
      */
     public void setPrecioLtCombustible(Double precioLtCombustible) {
@@ -70,6 +76,7 @@ public abstract class Vehiculo implements Registrable {
 
     /**
      * Getter de Precio por Hora de Viaje
+     *
      * @return Precio por Hora de Viaje
      */
     public Double getPrecioHrViaje() {
@@ -78,6 +85,7 @@ public abstract class Vehiculo implements Registrable {
 
     /**
      * Setter de Precio por Hora de Viaje
+     *
      * @param precioHrViaje Precio por Hora de Viaje
      */
     public void setPrecioHrViaje(Double precioHrViaje) {
@@ -85,10 +93,12 @@ public abstract class Vehiculo implements Registrable {
     }
 
     @Override
-    public void mostrarResumen() {
-        System.out.println("Nombre: " + getNombre());
-        System.out.println("Precio Lt de Combustible: " + getPrecioLtCombustible());
-        System.out.println("Precio Hr de Viaje: " + getPrecioHrViaje());
+    public String mostrarResumen() {
+        String resumen = "";
+        resumen += "Nombre: " + getNombre() + "\n";
+        resumen += "Precio Lt de Combustible: " + getPrecioLtCombustible() + "\n";
+        resumen += "Precio Hr de Viaje: " + getPrecioHrViaje() + "\n";
+        return resumen;
     }
 
     @Override

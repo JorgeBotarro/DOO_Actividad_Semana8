@@ -12,6 +12,7 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Constructor Parcial
+     *
      * @param numeroParadas Numero de Paradas
      */
     public RutaGastronomica(int numeroParadas) {
@@ -21,6 +22,7 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Constructor de Copia Vacio
+     *
      * @param servicioTuristico Servicio a Copiar
      */
     public RutaGastronomica(ServicioTuristico servicioTuristico) {
@@ -29,8 +31,9 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Constructor de Copia Completo
+     *
      * @param servicioTuristico Servicio a Copiar
-     * @param numeroParadas Numero de Paradas
+     * @param numeroParadas     Numero de Paradas
      */
     public RutaGastronomica(ServicioTuristico servicioTuristico, int numeroParadas) {
         super(servicioTuristico);
@@ -39,7 +42,8 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Constructor Completo
-     * @param nombre Nombre
+     *
+     * @param nombre        Nombre
      * @param duracionHoras Duracion en Horas
      * @param numeroParadas Numero de Paradas
      */
@@ -50,6 +54,7 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Getter de Numero de Paradas
+     *
      * @return Numero de Paradas
      */
     public int getNumeroParadas() {
@@ -58,6 +63,7 @@ public class RutaGastronomica extends ServicioTuristico {
 
     /**
      * Setter de Numero de Paradas
+     *
      * @param numeroParadas Numero de Paradas
      */
     public void setNumeroParadas(int numeroParadas) {
@@ -65,9 +71,11 @@ public class RutaGastronomica extends ServicioTuristico {
     }
 
     @Override
-    public void mostrarResumen() {
-        super.mostrarResumen();
-        System.out.println("Numero de Paradas: " + getNumeroParadas());
+    public String mostrarResumen() {
+        String resumen = "";
+        resumen += super.mostrarResumen();
+        resumen += "Numero de Paradas: " + getNumeroParadas() + "\n";
+        return resumen;
     }
 
     @Override

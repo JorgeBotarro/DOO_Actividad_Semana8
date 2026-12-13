@@ -14,7 +14,7 @@ Implementación de la App `Llanquihue Tour vFinal`?.
     - `Vehiculo`: Clase base, implementa `Registrable`
       - `Bus`
       - `Automovil`
-    - `Empleado`: Clase base, implementa `Registrable`
+    - `Persona`: Clase base, implementa `Registrable`
       - `GuiaTuristico`
       - `CallCenter`
       - `Secretario`

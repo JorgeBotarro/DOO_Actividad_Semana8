@@ -1,6 +1,9 @@
 package data;
 
-import model.*;
+import model.CallCenter;
+import model.GuiaTuristico;
+import model.Registrable;
+import model.Secretario;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -12,6 +15,7 @@ public class GestorPersonas implements GestorEntidades {
 
     /**
      * Genera dos de cada tipo de Persona, con datos de prueba
+     *
      * @return Una lista de 6 personas, con cada permutacion de clase.
      */
     public static List<Registrable> generar() {
