@@ -9,7 +9,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Punto de entrada de Llanquihue Tour v4
+ * Punto de entrada de Llanquihue Tour vFinal
  */
 public class Main {
 
