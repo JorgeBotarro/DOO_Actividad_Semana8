@@ -37,4 +37,4 @@ Basta con abrir la carpeta base en el IDE y ejecutar la clase Main.java
 
 ## Video explicacativo
 
-[https://youtu.be/IzomI48rNkI](Youtube)
+[https://www.youtube.com/watch?v=IzomI48rNkI](Youtube)
